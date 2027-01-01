@@ -26,6 +26,7 @@ Nothing is final until version 1, including the drawings and the ids. We'd most 
 
 ## The icons
 
+<!-- icons: build.mjs writes this table -->
 | Id | Name | Use it for | Game |
 |---|---|---|---|
 | `pack-draft` | Draft pack | One booster pack, draft boosters | Magic |
@@ -55,6 +56,7 @@ Nothing is final until version 1, including the drawings and the ids. We'd most 
 | `tin` | Tin | A metal tin with packs or cards inside | Any |
 | `secret-lair` | Secret Lair drop | One or more Secret Lair drops | Magic |
 | `other` | Everything else | Any sealed product without an icon of its own | Any |
+<!-- /icons -->
 
 ## Using them
 
@@ -62,7 +64,7 @@ Nothing is final until version 1, including the drawings and the ids. We'd most 
 |---|---|
 | `svg/` | Each icon as an SVG, sharp at any size |
 | `png/` | Each icon as a 512-pixel picture with a clear background |
-| `icons.json` | Every icon's id, name, meaning and drawing, and where a set code goes |
+| `icons.json` | Every icon's id, name, meaning, main color and drawing, and where a set code goes |
 | `icons.js` | Puts a set code on an icon, and picks the right icon for a Magic product |
 
 ```js
@@ -86,6 +88,10 @@ The drawings and code here are under [CC0 1.0](LICENSE), which gives up our copy
 
 CC0 doesn't cover anything that belongs to others, or the name "Every Last Pack". The icons contain no Wizards of the Coast logos, set symbols or mana symbols. This project isn't made, approved or sponsored by Wizards of the Coast or MTGJSON. Magic: The Gathering and Secret Lair are trademarks of Wizards of the Coast.
 
-## Who made this
+## Changing an icon
 
-The icons come from [Every Last Pack](https://everylastpack.com), a collection tracker that uses them too.
+`icons.json` is the original, and everything else is made from it. After editing it, run `npm install`, then `npm run build`, which redraws `svg/`, `png/`, `preview.png` and the table above.
+
+## Who runs this
+
+This is an open project, started and maintained by [Every Last Pack](https://everylastpack.com), a collection tracker. Every Last Pack's own icons are copied from here, under the same terms everyone else gets.
